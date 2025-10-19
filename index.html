@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>German Flashcards App</title>
+    <link rel="stylesheet" href="styles.css?v=2.0">
+</head>
+<body>
+    <div class="container">
+
+
+
+
+        <!-- Home Screen / Lobby -->
+        <div id="homeScreen" class="home-screen" style="display: flex;">
+            <div class="home-content">
+                <div class="app-header">
+                    <h1 class="animated-title">German Learning Games</h1>
+                    <p class="animated-subtitle">Master German with fun interactive games!</p>
+                </div>
+
+                <div class="game-selection">
+                    <button id="guessingWordsBtn" class="game-btn game-btn-primary" style="background: linear-gradient(135deg, #ff1744 0%, #ff5722 100%) !important; color: white !important; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;">
+                        <div class="game-icon">🎯</div>
+                        <h3>Guessing Words</h3>
+                        <p>Translate German words to English</p>
+                    </button>
+
+                    <button id="sentenceCompletionBtn" class="game-btn game-btn-secondary" style="background: linear-gradient(135deg, #00e676 0%, #00bfa5 100%) !important; color: white !important; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;">
+                        <div class="game-icon">📝</div>
+                        <h3>Sentence Completion</h3>
+                        <p>Fill in the blanks in German sentences</p>
+                    </button>
+
+                    <button id="testModeBtn" class="game-btn game-btn-test" style="background: linear-gradient(135deg, #ff6f00 0%, #ff8f00 100%) !important; color: white !important; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;">
+                        <div class="game-icon">📊</div>
+                        <h3>Test Mode</h3>
+                        <p>Take a quiz with random words</p>
+                    </button>
+
+                    <button id="readingModeBtn" class="game-btn game-btn-reading" style="background: linear-gradient(135deg, #7b1fa2 0%, #5e35b1 100%) !important; color: white !important; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;">
+                        <div class="game-icon">📖</div>
+                        <h3>Reading Practice</h3>
+                        <p>Read text with vocabulary words</p>
+                    </button>
+                </div>
+
+
+
+                <div class="home-footer">
+                    <p class="made-by">Made with ❤️ by <span class="developer-name">FikiPro15</span> (Filip Todorovic)</p>
+                    <p class="version">Version 4.0 - Grade-Based Learning</p>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- Grade Selection Screen -->
+        <div id="gradeSelectionScreen" class="grade-selection-screen" style="display: none;">
+            <div class="grade-selection-content">
+                <h1 class="grade-title">🎓 Select Your Grade</h1>
+                <p class="grade-subtitle">Choose your grade level to start learning German</p>
+
+                <div class="grade-buttons">
+                    <button id="grade5Btn" class="grade-btn grade-5">
+                        <div class="grade-icon">📚</div>
+                        <h3>5th Grade</h3>
+                        <p>Basic vocabulary</p>
+                    </button>
+
+                    <button id="grade6Btn" class="grade-btn grade-6">
+                        <div class="grade-icon">📖</div>
+                        <h3>6th Grade</h3>
+                        <p>Intermediate words</p>
+                    </button>
+
+                    <button id="grade7Btn" class="grade-btn grade-7">
+                        <div class="grade-icon">🎒</div>
+                        <h3>7th Grade</h3>
+                        <p>Advanced vocabulary</p>
+                    </button>
+
+                    <button id="grade8Btn" class="grade-btn grade-8">
+                        <div class="grade-icon">🎓</div>
+                        <h3>8th Grade</h3>
+                        <p>Complex structures</p>
+                    </button>
+
+                    <button id="randomGradeBtn" class="grade-btn grade-random">
+                        <div class="grade-icon">🎲</div>
+                        <h3>Random Mix</h3>
+                        <p>Mixed difficulty</p>
+                    </button>
+                </div>
+
+                <div class="grade-footer">
+                    <button id="backToHomeFromGrade" class="btn btn-outline">🏠 Back to Home</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Selection Screen (for 7th grade) -->
+        <div id="sectionSelectionScreen" class="section-selection-screen" style="display: none;">
+            <div class="section-selection-content">
+                <h1 class="section-title">📋 Select Section - 7th Grade</h1>
+                <p class="section-subtitle">Choose which section you want to practice</p>
+
+                <div class="section-buttons">
+                    <button id="section1Btn" class="section-btn section-1">
+                        <div class="section-icon">🌟</div>
+                        <h3>First Section</h3>
+                        <p>Travel & Vacation vocabulary</p>
+                    </button>
+
+                    <button id="section2Btn" class="section-btn section-2">
+                        <div class="section-icon">⭐</div>
+                        <h3>Second Section</h3>
+                        <p>Coming soon...</p>
+                    </button>
+
+                    <button id="section3Btn" class="section-btn section-3">
+                        <div class="section-icon">💫</div>
+                        <h3>Third Section</h3>
+                        <p>Coming soon...</p>
+                    </button>
+                </div>
+
+                <div class="section-footer">
+                    <button id="backToGradeSelection" class="btn btn-outline">⬅️ Back to Grades</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Translation Mode Selection -->
+        <div id="translationModeScreen" class="translation-mode-screen" style="display: none;">
+            <div class="translation-mode-content">
+                <h1 class="mode-title">🌍 Choose Translation Mode</h1>
+                <p class="mode-subtitle">Select the direction you want to practice</p>
+
+                <div class="mode-buttons">
+                    <button id="germanToEnglishBtn" class="mode-btn mode-german-to-english">
+                        <div class="mode-icon">🇩🇪➡️🇬🇧</div>
+                        <h3>German → English</h3>
+                        <p>See German word, type English translation</p>
+                    </button>
+
+                    <button id="englishToGermanBtn" class="mode-btn mode-english-to-german">
+                        <div class="mode-icon">🇬🇧➡️🇩🇪</div>
+                        <h3>English → German</h3>
+                        <p>See English word, type German translation</p>
+                    </button>
+
+                    <button id="serbianToGermanBtn" class="mode-btn mode-serbian-to-german">
+                        <div class="mode-icon">🇷🇸➡️🇩🇪</div>
+                        <h3>Serbian → German</h3>
+                        <p>See Serbian word, type German translation</p>
+                    </button>
+
+                    <button id="germanToSerbianBtn" class="mode-btn mode-german-to-serbian">
+                        <div class="mode-icon">🇩🇪➡️🇷🇸</div>
+                        <h3>German → Serbian</h3>
+                        <p>See German word, type Serbian translation</p>
+                    </button>
+                </div>
+
+                <div class="mode-footer">
+                    <button id="backToSectionSelection" class="btn btn-outline">⬅️ Back to Sections</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Container (hidden initially) -->
+        <div id="gameContainer" class="game-container" style="display: none;">
+            <header class="game-header">
+                <button id="backToHomeBtn" class="back-btn">🏠 Back to Home</button>
+                <h1 id="gameTitle">🇩🇪 German Flashcards</h1>
+                <p id="gameDescription">Learn German vocabulary with interactive flashcards</p>
+            </header>
+
+        <main>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-value" id="currentCard">1</span>
+                    <span class="stat-label">of</span>
+                    <span class="stat-value" id="totalCards">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="score">0</span>
+                    <span class="stat-label">correct</span>
+                </div>
+            </div>
+
+            <div class="flashcard" id="flashcard">
+                <div class="card-content">
+                    <div class="card-front" id="cardFront">
+                        <h2 id="germanWord">Loading...</h2>
+                        <p class="word-type" id="wordType"></p>
+                    </div>
+                    <div class="card-back" id="cardBack" style="display: none;">
+                        <h2 id="englishTranslation"></h2>
+                        <p class="example" id="example"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="answer-input-container" id="answerInputContainer">
+                    <input type="text" id="textInput" placeholder="Type the English translation..." class="answer-input">
+                    <button id="submitAnswerButton" class="btn btn-primary">Submit Answer</button>
+                </div>
+                <button id="nextButton" class="btn btn-secondary" style="display: none;">Next Card</button>
+                <button id="showAnswerButton" class="btn btn-outline">Show Answer</button>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="resetButton" class="btn btn-outline">Reset Progress</button>
+            <button id="shuffleButton" class="btn btn-outline">Shuffle Cards</button>
+            <button id="editModeButton" class="btn btn-outline">Edit Words</button>
+        </footer>
+
+        <!-- Admin Panel Button (Fixed Position) -->
+        <button id="adminPanelButton" class="admin-panel-btn" title="Admin Panel">⚙️</button>
+
+        <!-- Password Modal -->
+        <div id="passwordModal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <h3>🔐 Admin Access</h3>
+                <p>Enter admin password to access the control panel:</p>
+                <input type="password" id="adminPassword" placeholder="Enter password..." />
+                <div class="modal-buttons">
+                    <button id="passwordSubmit" class="btn btn-correct">Access</button>
+                    <button id="passwordCancel" class="btn btn-secondary">Cancel</button>
+                </div>
+                <p class="error-message" id="passwordError" style="display: none; color: #f44336; margin-top: 10px;"></p>
+            </div>
+        </div>
+
+        <!-- Admin Panel Modal -->
+        <div id="adminModal" class="modal admin-modal" style="display: none;">
+            <div class="modal-content admin-content">
+                <div class="admin-header">
+                    <h3>🎛️ Admin Control Panel</h3>
+                    <button id="closeAdminModal" class="btn btn-secondary">✕</button>
+                </div>
+
+                <div class="admin-section">
+                    <h4>🔒 Game Control</h4>
+                    <button id="lockGameBtn" class="btn btn-wrong admin-btn">Lock Game</button>
+                    <button id="unlockGameBtn" class="btn btn-correct admin-btn" style="display: none;">Unlock Game</button>
+                    <p id="gameStatus" class="status-text">Status: <span class="status-unlocked">Unlocked</span></p>
+                </div>
+
+                <div class="admin-section">
+                    <h4>📢 Commander Terminal</h4>
+                    <div class="command-interface">
+                        <div class="terminal-header">
+                            <span class="terminal-title">🌈 Command Console</span>
+                            <span class="terminal-status">● Online</span>
+                        </div>
+                        <div class="command-input-area">
+                            <div class="command-prompt">
+                                <span class="prompt-symbol">></span>
+                                <input type="text" id="commandInput" placeholder="Enter command..." class="command-input" autocomplete="off">
+                            </div>
+                            <button id="commandSubmitBtn" class="btn btn-primary admin-btn">🚀 Execute</button>
+                        </div>
+                        <div class="command-history" id="commandHistory"></div>
+                        <div class="command-help">
+                            <div class="help-header">Available Commands:</div>
+                            <div class="help-commands">
+                                <div class="help-category">
+                                    <strong>💬 Messages:</strong>
+                                    <div class="help-cmd">/say [message] - Broadcast a message to all users</div>
+                                    <div class="help-cmd">/announce [message] - Make an important announcement (stays longer)</div>
+                                    <div class="help-cmd">/clear - Clear all broadcast messages</div>
+                                </div>
+                                <div class="help-category">
+                                    <strong>🔥 Special Effects:</strong>
+                                    <div class="help-cmd">/fire - 🔥 FIRE EXPLOSION that covers everyone's screen!</div>
+                                    <div class="help-cmd">/rockets - 🚀 ULTIMATE ROCKET EXPLOSION - THE MOST EPIC ONE!</div>
+                                </div>
+                                <div class="help-category">
+                                    <strong>💎 Diamond System:</strong>
+                                    <div class="help-cmd">give 10 g - Give yourself 10 diamonds</div>
+                                </div>
+                                <div class="help-category">
+                                    <strong>🎮 Game Control:</strong>
+                                    <div class="help-cmd">/help - Show this help message</div>
+                                </div>
+                                <div class="help-category">
+                                    <strong>📝 Examples:</strong>
+                                    <div class="help-cmd">/say Hello everyone! Welcome to German class! 👋</div>
+                                    <div class="help-cmd">/fire - Creates fire explosion effect 🔥</div>
+                                    <div class="help-cmd">/rockets - Creates ultimate rocket explosion 🚀</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4>📡 Broadcast Messages</h4>
+                    <div id="broadcastArea" class="broadcast-area"></div>
+                </div>
+
+                <div class="admin-section">
+                    <h4>📊 Statistics</h4>
+                    <div class="stats-display">
+                        <p>Total Words: <span id="adminTotalWords">0</span></p>
+                        <p>Current Session Score: <span id="adminSessionScore">0</span></p>
+                        <p>Best Score: <span id="adminBestScore">0</span></p>
+                        <p>Games Played: <span id="adminGamesPlayed">0</span></p>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4>🌍 Language Settings</h4>
+                    <div class="language-controls">
+                        <label>
+                            <input type="checkbox" id="serbianMode"> Enable Serbian Language 🇷🇸
+                        </label>
+                        <div id="serbianOptions" style="display: none; margin-top: 15px;">
+                            <div class="serbian-modes">
+                                <button id="serbianToGermanBtn" class="btn btn-primary admin-btn">Serbian → German</button>
+                                <button id="germanToSerbianBtn" class="btn btn-secondary admin-btn">German → Serbian</button>
+                            </div>
+                            <p class="serbian-status">Status: <span id="currentSerbianMode">None</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4>🎨 Appearance</h4>
+                    <div class="appearance-controls">
+                        <label>
+                            <input type="checkbox" id="shinyMode"> Enable Shiny Mode ✨
+                        </label>
+                        <label>
+                            <input type="checkbox" id="darkMode"> Dark Mode 🌙
+                        </label>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h4>⚙️ Advanced Options</h4>
+                    <button id="exportDataBtn" class="btn btn-primary admin-btn">Export All Data</button>
+                    <button id="clearAllDataBtn" class="btn btn-wrong admin-btn">Clear All Progress</button>
+                    <button id="resetToDefaultsBtn" class="btn btn-secondary admin-btn">Reset to Defaults</button>
+                </div>
+
+                <div class="admin-section">
+                    <h4>🎆 Admin Abuse Zone</h4>
+                    <p class="admin-warning">⚠️ Warning: These features are for testing and fun only!</p>
+                    <button id="fireworksBtn" class="btn btn-special admin-btn">🎆 Launch Fireworks</button>
+                    <button id="adminForceCorrectBtn" class="btn btn-wrong admin-btn">🔥 Force +10 Points</button>
+                    <button id="adminResetScoresBtn" class="btn btn-wrong admin-btn">💥 Reset All Scores</button>
+                    <button id="adminAddWordsBtn" class="btn btn-primary admin-btn">📚 Add Random Words</button>
+                    <button id="adminChaosBtn" class="btn btn-special admin-btn">🎉 CHAOS MODE</button>
+                </div>
+
+                <div class="admin-footer">
+                    <p class="admin-branding">✨ Shiny By FikiPro15 ✨</p>
+                    <p class="admin-version">Version 2.0 - Premium Edition</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Edit Mode Panel (initially hidden) -->
+        <div id="editPanel" class="edit-panel" style="display: none;">
+            <div class="edit-header">
+                <h3>Edit Vocabulary</h3>
+                <button id="closeEditPanel" class="btn btn-secondary">✕</button>
+            </div>
+            
+            <div class="edit-form">
+                <h4 id="formTitle">Add New Word</h4>
+                <form id="wordForm">
+                    <div class="form-group">
+                        <label for="germanWordInput">German Word:</label>
+                        <input type="text" id="germanWordInput" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="englishWordInput">English Translation:</label>
+                        <input type="text" id="englishWordInput" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="wordTypeInput">Word Type:</label>
+                        <select id="wordTypeInput" required>
+                            <option value="">Select type...</option>
+                            <option value="noun">Noun</option>
+                            <option value="verb">Verb</option>
+                            <option value="adjective">Adjective</option>
+                            <option value="adverb">Adverb</option>
+                            <option value="phrase">Phrase</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="exampleInput">Example Sentence:</label>
+                        <input type="text" id="exampleInput">
+                    </div>
+                    
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-correct">Save Word</button>
+                        <button type="button" id="cancelEdit" class="btn btn-secondary">Cancel</button>
+                        <button type="button" id="editWord" class="btn btn-primary" style="display: none;">Update Word</button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="words-list">
+                <h4>Your Words</h4>
+                <div id="wordsListContainer"></div>
+            </div>
+        </div>
+
+
+        </div>
+    </div>
+
+    <script src="dist/app.js"></script>
+    <script src="command-executor.js"></script>
+</body>
+</html>

@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<words>
+    <!-- Basic Words - Serbian -->
+    <word>
+        <serbian>kuća</serbian>
+        <german>das Haus</german>
+        <english>house</english>
+        <type>noun</type>
+        <example>Kuća je veoma lepa.</example>
+    </word>
+    <word>
+        <serbian>pas</serbian>
+        <german>der Hund</german>
+        <english>dog</english>
+        <type>noun</type>
+        <example>Pas se igra u dvorištu.</example>
+    </word>
+    <word>
+        <serbian>mačka</serbian>
+        <german>die Katze</german>
+        <english>cat</english>
+        <type>noun</type>
+        <example>Mačka spava na sofi.</example>
+    </word>
+    <word>
+        <serbian>jesti</serbian>
+        <german>essen</german>
+        <english>eat</english>
+        <type>verb</type>
+        <example>Volim da jedem picu.</example>
+    </word>
+    <word>
+        <serbian>piti</serbian>
+        <german>trinken</german>
+        <english>drink</english>
+        <type>verb</type>
+        <example>Pijemo vodu.</example>
+    </word>
+    <word>
+        <serbian>lep</serbian>
+        <german>schön</german>
+        <english>beautiful</english>
+        <type>adjective</type>
+        <example>Dan je veoma lep.</example>
+    </word>
+    <word>
+        <serbian>veliki</serbian>
+        <german>groß</german>
+        <english>big</english>
+        <type>adjective</type>
+        <example>To je veliki auto.</example>
+    </word>
+    <word>
+        <serbian>mali</serbian>
+        <german>klein</german>
+        <english>small</english>
+        <type>adjective</type>
+        <example>Malo dete se igra.</example>
+    </word>
+    <word>
+        <serbian>voda</serbian>
+        <german>das Wasser</german>
+        <english>water</english>
+        <type>noun</type>
+        <example>Voda je hladna.</example>
+    </word>
+    <word>
+        <serbian>hleb</serbian>
+        <german>das Brot</german>
+        <english>bread</english>
+        <type>noun</type>
+        <example>Hleb je veoma ukusan.</example>
+    </word>
+    <word>
+        <serbian>iči</serbian>
+        <german>gehen</german>
+        <english>go</english>
+        <type>verb</type>
+        <example>Idem u školu.</example>
+    </word>
+    <word>
+        <serbian>doći</serbian>
+        <german>kommen</german>
+        <english>come</english>
+        <type>verb</type>
+        <example>Da li dolaziš sa mnom?</example>
+    </word>
+    <word>
+        <serbian>dobar</serbian>
+        <german>gut</german>
+        <english>good</english>
+        <type>adjective</type>
+        <example>Jelo je veoma dobro.</example>
+    </word>
+    <word>
+        <serbian>loš</serbian>
+        <german>schlecht</german>
+        <english>bad</english>
+        <type>adjective</type>
+        <example>Vreme je loše.</example>
+    </word>
+    <word>
+        <serbian>škola</serbian>
+        <german>die Schule</german>
+        <english>school</english>
+        <type>noun</type>
+        <example>Škola počinje u osam sati.</example>
+    </word>
+
+    <!-- 7th Grade - Section 1: Travel & Vacation Vocabulary - Serbian -->
+    <word>
+        <serbian>odmor</serbian>
+        <german>der Urlaub</german>
+        <english>vacation</english>
+        <type>noun</type>
+        <example>Idem na odmor leti.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>granica</serbian>
+        <german>die Grenze</german>
+        <english>border</english>
+        <type>noun</type>
+        <example>Prelazimo granicu za Austriju.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>jezero</serbian>
+        <german>der See</german>
+        <english>lake</english>
+        <type>noun</type>
+        <example>Bodensko jezero je veoma veliko.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>posetiti</serbian>
+        <german>besuchen</german>
+        <english>visit</english>
+        <type>verb</type>
+        <example>Posecujem moje babe i dede.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>surfovanje</serbian>
+        <german>das Surfen</german>
+        <english>surfing</english>
+        <type>noun</type>
+        <example>Surfovanje čini mnogo zabave.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>jedrenje na dasci</serbian>
+        <german>das Kitesurfen</german>
+        <english>kitesurfing</english>
+        <type>noun</type>
+        <example>Jedrenje na dasci je veoma ekstremno.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>brod</serbian>
+        <german>das Schiff</german>
+        <english>ship</english>
+        <type>noun</type>
+        <example>Brod plovi preko mora.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>ostrvo</serbian>
+        <german>die Insel</german>
+        <english>island</english>
+        <type>noun</type>
+        <example>Mallorca je prelepo ostrvo.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>šumsko područje</serbian>
+        <german>das Waldgebiet</german>
+        <english>forest area</english>
+        <type>noun</type>
+        <example>Šumsko područje je veoma zeleno.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>šetati</serbian>
+        <german>wandern</german>
+        <english>hike</english>
+        <type>verb</type>
+        <example>Šetamo kroz planine.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>roniti</serbian>
+        <german>tauchen</german>
+        <english>dive</english>
+        <type>verb</type>
+        <example>Volim da ronim u moru.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>zabavni park</serbian>
+        <german>der Freizeitpark</german>
+        <english>amusement park</english>
+        <type>noun</type>
+        <example>Zabavni park ima mnogo rolerkoustera.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>blizina</serbian>
+        <german>die Nähe</german>
+        <english>vicinity</english>
+        <type>noun</type>
+        <example>U blizini postoji jezero.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>u blizini</serbian>
+        <german>in der Nähe</german>
+        <english>nearby</english>
+        <type>phrase</type>
+        <example>Hotel je u blizini plaže.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>grad</serbian>
+        <german>die Stadt</german>
+        <english>city</english>
+        <type>noun</type>
+        <example>Berlin je veliki grad.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>cveta</serbian>
+        <german>boomen</german>
+        <english>boom</english>
+        <type>verb</type>
+        <example>Grad cveta ekonomski.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>stanovnik</serbian>
+        <german>der Bewohner</german>
+        <english>inhabitant</english>
+        <type>noun</type>
+        <example>Stanovnici su veoma prijateljski.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>plaža</serbian>
+        <german>der Strand</german>
+        <english>beach</english>
+        <type>noun</type>
+        <example>Na plaži se deca igraju.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>plažna korpa</serbian>
+        <german>der Strandkorb</german>
+        <english>beach chair</english>
+        <type>noun</type>
+        <example>Plažna korpa stoji pored mora.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>mesto</serbian>
+        <german>die Stelle</german>
+        <english>place</english>
+        <type>noun</type>
+        <example>Na ovom mestu je veoma lepo.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>na trećem mestu</serbian>
+        <german>an der dritten Stelle</german>
+        <english>in third place</english>
+        <type>phrase</type>
+        <example>On je na trećem mestu.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>znamenitost</serbian>
+        <german>die Sehenswürdigkeit</german>
+        <english>sight</english>
+        <type>noun</type>
+        <example>Dvorac je znamenitost.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>naći se</serbian>
+        <german>sich befinden</german>
+        <english>be located</english>
+        <type>verb</type>
+        <example>Muzej se nalazi u gradu.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>sever</serbian>
+        <german>der Norden</german>
+        <english>north</english>
+        <type>noun</type>
+        <example>Na severu je hladno.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>jug</serbian>
+        <german>der Süden</german>
+        <english>south</english>
+        <type>noun</type>
+        <example>Na jugu sija sunce.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>zapad</serbian>
+        <german>der Westen</german>
+        <english>west</english>
+        <type>noun</type>
+        <example>Amerika se nalazi na zapadu.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>istok</serbian>
+        <german>der Osten</german>
+        <english>east</english>
+        <type>noun</type>
+        <example>Kina se nalazi na istoku.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>more</serbian>
+        <german>das Meer</german>
+        <english>sea</english>
+        <type>noun</type>
+        <example>More je plavo i veliko.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>planine</serbian>
+        <german>das Gebirge</german>
+        <english>mountains</english>
+        <type>noun</type>
+        <example>Alpi su visoke planine.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>radovati se</serbian>
+        <german>sich freuen</german>
+        <english>be happy</english>
+        <type>verb</type>
+        <example>Radujem se odmoru.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>pozdraviti</serbian>
+        <german>begrüßen</german>
+        <english>greet</english>
+        <type>verb</type>
+        <example>Pozdravljam moje prijatelje.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>seosko imanje</serbian>
+        <german>der Bauernhof</german>
+        <english>farm</english>
+        <type>noun</type>
+        <example>Na seoskom imanju ima životinja.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>plan odmora</serbian>
+        <german>der Urlaubsplan</german>
+        <english>vacation plan</english>
+        <type>noun</type>
+        <example>Moj plan odmora je gotov.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>kuća za odmor</serbian>
+        <german>das Ferienhaus</german>
+        <english>vacation home</english>
+        <type>noun</type>
+        <example>Kuća za odmor je veoma udobna.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>animator</serbian>
+        <german>der Animateur</german>
+        <english>entertainer</english>
+        <type>noun</type>
+        <example>Animator organizuje igre.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>izlet</serbian>
+        <german>der Ausflug</german>
+        <english>trip</english>
+        <type>noun</type>
+        <example>Izlet ide do jezera.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>leteti</serbian>
+        <german>fliegen</german>
+        <english>fly</english>
+        <type>verb</type>
+        <example>Letimo za Španiju.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>studentski dom</serbian>
+        <german>das Studentenwohnheim</german>
+        <english>dormitory</english>
+        <type>noun</type>
+        <example>Studentski dom je veliki.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>upoznati</serbian>
+        <german>kennenlernen</german>
+        <english>get to know</english>
+        <type>verb</type>
+        <example>Upoznajem nove ljude.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>ostati</serbian>
+        <german>bleiben</german>
+        <english>stay</english>
+        <type>verb</type>
+        <example>Ostajemo dve nedelje.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>nažalost</serbian>
+        <german>leider</german>
+        <english>unfortunately</english>
+        <type>adverb</type>
+        <example>Nažalost pada kiša danas.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>mrziti</serbian>
+        <german>hassen</german>
+        <english>hate</english>
+        <type>verb</type>
+        <example>Mrzim kišno vreme.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>kamper</serbian>
+        <german>das Wohnmobil</german>
+        <english>camper</english>
+        <type>noun</type>
+        <example>Kamper vozi kroz Evropu.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>obala</serbian>
+        <german>die Küste</german>
+        <english>coast</english>
+        <type>noun</type>
+        <example>Na obali je vetrovito.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>smešan</serbian>
+        <german>lustig</german>
+        <english>funny</english>
+        <type>adjective</type>
+        <example>Film je veoma smešan.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>znati</serbian>
+        <german>wissen</german>
+        <english>know</english>
+        <type>verb</type>
+        <example>Znam odgovor.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>napojnica</serbian>
+        <german>das Trinkgeld</german>
+        <english>tip</english>
+        <type>noun</type>
+        <example>Napojnicu dajem konobaru.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>jahati</serbian>
+        <german>reiten</german>
+        <english>ride</english>
+        <type>verb</type>
+        <example>Volim da jašem konja.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>rođak</serbian>
+        <german>der Verwandte</german>
+        <english>relative</english>
+        <type>noun</type>
+        <example>Moji rođaci me posećuju.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>reka</serbian>
+        <german>der Fluss</german>
+        <english>river</english>
+        <type>noun</type>
+        <example>Rajna je velika reka.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>vreme</serbian>
+        <german>das Wetter</german>
+        <english>weather</english>
+        <type>noun</type>
+        <example>Vreme je danas lepo.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>padati kiša</serbian>
+        <german>regnen</german>
+        <english>rain</english>
+        <type>verb</type>
+        <example>Pada kiša ceo dan.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>sunčan</serbian>
+        <german>sonnig</german>
+        <english>sunny</english>
+        <type>adjective</type>
+        <example>Danas je sunčano.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>oblačno</serbian>
+        <german>bewölkt</german>
+        <english>cloudy</english>
+        <type>adjective</type>
+        <example>Nebo je oblačno.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>pasti sneg</serbian>
+        <german>schneien</german>
+        <english>snow</english>
+        <type>verb</type>
+        <example>Pada sneg zimi.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>vetrovit</serbian>
+        <german>windig</german>
+        <english>windy</english>
+        <type>adjective</type>
+        <example>Danas je veoma vetrovito.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>maglovit</serbian>
+        <german>neblig</german>
+        <english>foggy</english>
+        <type>adjective</type>
+        <example>Maglovito je ujutru.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>vruć</serbian>
+        <german>heiß</german>
+        <english>hot</english>
+        <type>adjective</type>
+        <example>Leto je veoma vruće.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>topao</serbian>
+        <german>warm</german>
+        <english>warm</english>
+        <type>adjective</type>
+        <example>Voda je topla.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>prohladan</serbian>
+        <german>kühl</german>
+        <english>cool</english>
+        <type>adjective</type>
+        <example>Veče je prohladno.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>hladan</serbian>
+        <german>kalt</german>
+        <english>cold</english>
+        <type>adjective</type>
+        <example>Zima je hladna.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>jesen</serbian>
+        <german>der Herbst</german>
+        <english>autumn</english>
+        <type>noun</type>
+        <example>U jesen opadaju lišće.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>zima</serbian>
+        <german>der Winter</german>
+        <english>winter</english>
+        <type>noun</type>
+        <example>Zima je bela i hladna.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>proleće</serbian>
+        <german>der Frühling</german>
+        <english>spring</english>
+        <type>noun</type>
+        <example>U proleće cvatu cveće.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <serbian>leto</serbian>
+        <german>der Sommer</german>
+        <english>summer</english>
+        <type>noun</type>
+        <example>Leto je toplo i sunčano.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+</words>

@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<words>
+    <!-- Basic Words -->
+    <word>
+        <german>das Haus</german>
+        <english>the house</english>
+        <type>noun</type>
+        <example>Das Haus ist sehr schön.</example>
+    </word>
+    <word>
+        <german>der Hund</german>
+        <english>the dog</english>
+        <type>noun</type>
+        <example>Der Hund spielt im Garten.</example>
+    </word>
+    <word>
+        <german>die Katze</german>
+        <english>the cat</english>
+        <type>noun</type>
+        <example>Die Katze schläft auf dem Sofa.</example>
+    </word>
+    <word>
+        <german>essen</german>
+        <english>eat</english>
+        <type>verb</type>
+        <example>Ich esse gern Pizza.</example>
+    </word>
+    <word>
+        <german>trinken</german>
+        <english>drink</english>
+        <type>verb</type>
+        <example>Wir trinken Wasser.</example>
+    </word>
+    <word>
+        <german>schön</german>
+        <english>beautiful</english>
+        <type>adjective</type>
+        <example>Der Tag ist sehr schön.</example>
+    </word>
+    <word>
+        <german>der Ausflug</german>
+        <english>trip</english>
+        <type>noun</type>
+        <example>Der Ausflug geht zum See.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Studentenwohnheim</german>
+        <english>dormitory</english>
+        <type>noun</type>
+        <example>Das Studentenwohnheim ist groß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Wohnmobil</german>
+        <english>camper</english>
+        <type>noun</type>
+        <example>Das Wohnmobil fährt durch Europa.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Küste</german>
+        <english>coast</english>
+        <type>noun</type>
+        <example>An der Küste ist es windig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Trinkgeld</german>
+        <english>tip</english>
+        <type>noun</type>
+        <example>Das Trinkgeld gebe ich dem Kellner.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Verwandte</german>
+        <english>relative</english>
+        <type>noun</type>
+        <example>Meine Verwandten besuchen mich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Fluss</german>
+        <english>river</english>
+        <type>noun</type>
+        <example>Der Rhein ist ein großer Fluss.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Wetter</german>
+        <english>weather</english>
+        <type>noun</type>
+        <example>Das Wetter ist heute schön.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Grenze</german>
+        <english>border</english>
+        <type>noun</type>
+        <example>Wir überqueren die Grenze nach Österreich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der See</german>
+        <english>lake</english>
+        <type>noun</type>
+        <example>Der Bodensee ist sehr groß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>besuchen</german>
+        <english>visit</english>
+        <type>verb</type>
+        <example>Ich besuche meine Großeltern.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Surfen</german>
+        <english>surfing</english>
+        <type>noun</type>
+        <example>Das Surfen macht viel Spaß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Kitesurfen</german>
+        <english>kitesurfing</english>
+        <type>noun</type>
+        <example>Das Kitesurfen ist sehr extrem.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Schiff</german>
+        <english>ship</english>
+        <type>noun</type>
+        <example>Das Schiff fährt übers Meer.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Insel</german>
+        <english>island</english>
+        <type>noun</type>
+        <example>Mallorca ist eine schöne Insel.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Waldgebiet</german>
+        <english>the forest area</english>
+        <type>noun</type>
+        <example>Das Waldgebiet ist sehr grün.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>wandern</german>
+        <english>hike</english>
+        <type>verb</type>
+        <example>Wir wandern durch die Berge.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>tauchen</german>
+        <english>dive</english>
+        <type>verb</type>
+        <example>Ich tauche gerne im Meer.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Freizeitpark</german>
+        <english>amusement park</english>
+        <type>noun</type>
+        <example>Der Freizeitpark hat viele Achterbahnen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Nähe</german>
+        <english>the vicinity</english>
+        <type>noun</type>
+        <example>In der Nähe gibt es einen See.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>in der Nähe</german>
+        <english>nearby</english>
+        <type>phrase</type>
+        <example>Das Hotel ist in der Nähe vom Strand.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Stadt</german>
+        <english>the city</english>
+        <type>noun</type>
+        <example>Berlin ist eine große Stadt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>boomen</german>
+        <english>boom</english>
+        <type>verb</type>
+        <example>Die Stadt boomt wirtschaftlich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Bewohner</german>
+        <english>inhabitant</english>
+        <type>noun</type>
+        <example>Die Bewohner sind sehr freundlich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Strand</german>
+        <english>beach</english>
+        <type>noun</type>
+        <example>Am Strand spielen die Kinder.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Strandkorb</german>
+        <english>beach chair</english>
+        <type>noun</type>
+        <example>Der Strandkorb steht am Meer.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Stelle</german>
+        <english>place</english>
+        <type>noun</type>
+        <example>An dieser Stelle ist es sehr schön.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>an der dritten Stelle</german>
+        <english>in third place</english>
+        <type>phrase</type>
+        <example>Er ist an der dritten Stelle.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Sehenswürdigkeit</german>
+        <english>sight</english>
+        <type>noun</type>
+        <example>Das Schloss ist eine Sehenswürdigkeit.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>sich befinden</german>
+        <english>be located</english>
+        <type>verb</type>
+        <example>Das Museum befindet sich in der Stadt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Nord</german>
+        <english>north</english>
+        <type>noun</type>
+        <example>Im Norden ist es kalt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Süd</german>
+        <english>south</english>
+        <type>noun</type>
+        <example>Im Süden scheint die Sonne.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der West</german>
+        <english>west</english>
+        <type>noun</type>
+        <example>Amerika liegt im Westen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Ost</german>
+        <english>east</english>
+        <type>noun</type>
+        <example>China liegt im Osten.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Meer</german>
+        <english>sea</english>
+        <type>noun</type>
+        <example>Das Meer ist blau und groß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Gebirge</german>
+        <english>mountains</english>
+        <type>noun</type>
+        <example>Die Alpen sind ein hohes Gebirge.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>sich freuen</german>
+        <english>be happy</english>
+        <type>verb</type>
+        <example>Ich freue mich auf den Urlaub.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>begrüßen</german>
+        <english>greet</english>
+        <type>verb</type>
+        <example>Ich begrüße meine Freunde.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Bauernhof</german>
+        <english>farm</english>
+        <type>noun</type>
+        <example>Auf dem Bauernhof gibt es Tiere.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Urlaubsplan</german>
+        <english>vacation plan</english>
+        <type>noun</type>
+        <example>Mein Urlaubsplan ist fertig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Ferienhaus</german>
+        <english>vacation home</english>
+        <type>noun</type>
+        <example>Das Ferienhaus ist sehr gemütlich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Animateur</german>
+        <english>entertainer</english>
+        <type>noun</type>
+        <example>Der Animateur organisiert Spiele.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Ausflug</german>
+        <english>the trip</english>
+        <type>noun</type>
+        <example>Der Ausflug geht zum See.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>fliegen</german>
+        <english>fly</english>
+        <type>verb</type>
+        <example>Wir fliegen nach Spanien.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Studentenwohnheim</german>
+        <english>the dormitory</english>
+        <type>noun</type>
+        <example>Das Studentenwohnheim ist groß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>kennenlernen</german>
+        <english>get to know</english>
+        <type>verb</type>
+        <example>Ich lerne neue Leute kennen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>bleiben</german>
+        <english>stay</english>
+        <type>verb</type>
+        <example>Wir bleiben zwei Wochen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>leider</german>
+        <english>unfortunately</english>
+        <type>adverb</type>
+        <example>Leider regnet es heute.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>hassen</german>
+        <english>hate</english>
+        <type>verb</type>
+        <example>Ich hasse Regenwetter.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Wohnmobil</german>
+        <english>the camper</english>
+        <type>noun</type>
+        <example>Das Wohnmobil fährt durch Europa.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>die Küste</german>
+        <english>the coast</english>
+        <type>noun</type>
+        <example>An der Küste ist es windig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>lustig</german>
+        <english>funny</english>
+        <type>adjective</type>
+        <example>Der Film ist sehr lustig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>wissen</german>
+        <english>know</english>
+        <type>verb</type>
+        <example>Ich weiß die Antwort.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Trinkgeld</german>
+        <english>the tip</english>
+        <type>noun</type>
+        <example>Das Trinkgeld gebe ich dem Kellner.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>reiten</german>
+        <english>ride</english>
+        <type>verb</type>
+        <example>Ich reite gerne Pferd.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Verwandte</german>
+        <english>cousin</english>
+        <type>noun</type>
+        <example>Meine Verwandten besuchen mich.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Fluss</german>
+        <english>river</english>
+        <type>noun</type>
+        <example>Der Rhein ist ein großer Fluss.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>das Wetter</german>
+        <english>weather</english>
+        <type>noun</type>
+        <example>Das Wetter ist heute schön.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>regnen</german>
+        <english>rain</english>
+        <type>verb</type>
+        <example>Es regnet den ganzen Tag.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>sonnig</german>
+        <english>sunny</english>
+        <type>adjective</type>
+        <example>Heute ist es sonnig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>bewölkt</german>
+        <english>cloudy</english>
+        <type>adjective</type>
+        <example>Der Himmel ist bewölkt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>schneien</german>
+        <english>snow</english>
+        <type>verb</type>
+        <example>Es schneit im Winter.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>windig</german>
+        <english>windy</english>
+        <type>adjective</type>
+        <example>Heute ist es sehr windig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>neblig</german>
+        <english>foggy</english>
+        <type>adjective</type>
+        <example>Es ist neblig am Morgen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>heiß</german>
+        <english>hot</english>
+        <type>adjective</type>
+        <example>Der Sommer ist sehr heiß.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>warm</german>
+        <english>warm</english>
+        <type>adjective</type>
+        <example>Das Wasser ist warm.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>kühl</german>
+        <english>cool</english>
+        <type>adjective</type>
+        <example>Der Abend ist kühl.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>kalt</german>
+        <english>cold</english>
+        <type>adjective</type>
+        <example>Der Winter ist kalt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Herbst</german>
+        <english>autumn</english>
+        <type>noun</type>
+        <example>Im Herbst fallen die Blätter.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Winter</german>
+        <english>winter</english>
+        <type>noun</type>
+        <example>Der Winter ist weiß und kalt.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Frühling</german>
+        <english>spring</english>
+        <type>noun</type>
+        <example>Im Frühling blühen die Blumen.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+    <word>
+        <german>der Sommer</german>
+        <english>summer</english>
+        <type>noun</type>
+        <example>Der Sommer ist warm und sonnig.</example>
+        <grade>7</grade>
+        <section>1</section>
+    </word>
+</words>
